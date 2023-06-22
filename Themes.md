@@ -38,7 +38,7 @@ palette:
 
 ## Boo Berry 
 
-```
+```yaml
 palette:
   background: "#3A2A4D"
   text: "#C7B8E0"
