@@ -36,3 +36,19 @@ palette:
 
 <img width="1136" src="https://github.com/squidowl/halloy/assets/2248455/cb683c5f-5576-4b5b-aab1-3a9906a67eaf">
 
+## Boo Berry 
+
+```
+palette:
+  background: "#3A2A4D"
+  text: "#C7B8E0"
+  action: "#C78DFC"
+  accent: "#C78DFC"
+  alert: "#E3C0A8"
+  error: "#D678B5"
+  info: "#C7B8E0"
+  success: "#7FC9AB"
+```
+
+<img width="1136" src="https://github.com/squidowl/halloy/assets/2248455/c23aef2e-7ed5-4337-bec9-741ccb8f84e2">
+
