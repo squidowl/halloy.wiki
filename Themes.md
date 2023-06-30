@@ -132,7 +132,23 @@ palette:
 
 <img width="1136" src="https://github.com/squidowl/halloy/assets/2248455/881da3be-8eb3-479b-a51a-9e4cd05d82ee">
 
-## Harmony
+## Harmony (Dark)
+
+```yaml
+palette:
+  background: "#1e1e1e"
+  text: "#e6e6e6"
+  action: "#64b5f6"
+  accent: "#f06292"
+  alert: "#ffca28"
+  error: "#ef5350"
+  info: "#4fc3f7"
+  success: "#81c784"
+```
+
+<img width="1136" src="https://github.com/squidowl/halloy/assets/2248455/34adc266-0c96-47b4-9483-fd8d76aa215c">
+
+## Harmony (Light)
 
 ```yaml
 palette:
