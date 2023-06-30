@@ -129,7 +129,24 @@ palette:
   info: "#2aa198"
   success: "#859900"
 ```
+
 <img width="1136" src="https://github.com/squidowl/halloy/assets/2248455/881da3be-8eb3-479b-a51a-9e4cd05d82ee">
+
+## Harmony
+
+```yaml
+palette:
+  background: "#f5f5f5"
+  text: "#333333"
+  action: "#4285F4"
+  accent: "#FF4081"
+  alert: "#FFC107"
+  error: "#F44336"
+  info: "#2196F3"
+  success: "#4CAF50"
+```
+
+<img width="1136" src="https://github.com/squidowl/halloy/assets/2248455/edceb470-76f0-4875-9051-180da0fb7652">
 
 ## Dracula
 
