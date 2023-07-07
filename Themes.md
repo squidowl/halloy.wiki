@@ -263,6 +263,8 @@ palette:
   success: "#40a02b" # Green
 ```
 
+<img width="1136" src="https://github.com/squidowl/halloy/assets/58074586/1fd2a15d-f08b-4845-900d-db28b8ef9713">
+
 ## Catpuccin Frappé
 
 ```yaml
@@ -279,6 +281,8 @@ palette:
   info: "#8caaee" # Blue
   success: "#a6d189" # Green
 ```
+
+<img width="1136" src="https://github.com/squidowl/halloy/assets/58074586/b1f0e4c0-6846-4c12-9064-f000623d7a1d">
 
 ## Catpuccin Macchiato
 
@@ -297,6 +301,8 @@ palette:
   success: "#a6da95" # Green
 ```
 
+<img width="1136" src="https://github.com/squidowl/halloy/assets/58074586/33a3d3e2-5481-49a4-ac46-a60db66344ba">
+
 ## Catpuccin Mocha
 
 ```yaml
@@ -313,3 +319,5 @@ palette:
   info: "#89b4fa" # Blue
   success: "#a6e3a1" # Green
 ```
+
+<img width="1136" src="https://github.com/squidowl/halloy/assets/58074586/2b717990-3f68-4240-b076-d279338dd2a6">
