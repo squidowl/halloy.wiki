@@ -1,12 +1,22 @@
 # Themes
 
-You can edit Halloy theme by editing the `~/.config/halloy/config.yaml` config:
+You can add new themes to Halloy by adding the below configurations to a `{themeName}.yaml` file and saving it in your themes directory:
+- Linux: `$HOME/.config/halloy/themes`
+- macOS: `$HOME/Library/Application Support/halloy/themes`
+- Windows: `{FOLDERID_RoamingAppData}\halloy\themes`
 
+You can then change the theme by editing the `theme:` field to the filename without the .yaml extension to select the theme you want.
+e.g.
+```yaml
+theme: "ferra"
+```
 # Available themes
 
 ## Zenburn
 
 ```yaml
+name: "zenburn"
+
 palette:
   background: "#3F3F3F"
   text: "#DCDCCC"
@@ -23,6 +33,8 @@ palette:
 ## Material
 
 ```yaml
+name: "material"
+
 palette:
   background: "#263238"
   text: "#EEFFFF"
@@ -39,6 +51,8 @@ palette:
 ## Oceanic Next
 
 ```yaml
+name: "oceanic next"
+
 palette:
   background: "#1B2B34"
   text: "#C0C5CE"
@@ -55,6 +69,8 @@ palette:
 ## Tomorrow Night
 
 ```yaml
+name: "tomorrow night"
+
 palette:
   background: "#1d1f21"
   text: "#c5c8c6"
@@ -71,6 +87,8 @@ palette:
 ## Monokai Pro
 
 ```yaml
+name: "monokai pro"
+
 palette:
   background: "#282828"
   text: "#f8f8f2"
@@ -87,6 +105,8 @@ palette:
 ## One Dark Pro
 
 ```yaml
+name: "one dark pro"
+
 palette:
   background: "#282c34"
   text: "#abb2bf"
@@ -103,6 +123,8 @@ palette:
 ## Nord
 
 ```yaml
+name: "nord"
+
 palette:
   background: "#2e3440"
   text: "#d8dee9"
@@ -119,6 +141,8 @@ palette:
 ## Solarized (Dark)
 
 ```yaml
+name: "solarized (dark)"
+
 palette:
   background: "#002b36"
   text: "#839496"
@@ -135,6 +159,8 @@ palette:
 ## Harmony (Dark)
 
 ```yaml
+name: "harmony (dark)"
+
 palette:
   background: "#1e1e1e"
   text: "#e6e6e6"
@@ -151,6 +177,8 @@ palette:
 ## Harmony (Light)
 
 ```yaml
+name: "harmony (light)"
+
 palette:
   background: "#f5f5f5"
   text: "#333333"
@@ -167,6 +195,8 @@ palette:
 ## Dracula
 
 ```yaml
+name: "dracula"
+
 palette:
   background: "#282a36"
   text: "#f8f8f2"
@@ -183,6 +213,8 @@ palette:
 ## Kanagawa
 
 ```yaml
+name: "kanagawa"
+
 palette:
   background: "#1f1f28"
   text: "#dcd7ba"
@@ -199,6 +231,8 @@ palette:
 ## Boo Berry 
 
 ```yaml
+name: "boo berry"
+
 palette:
   background: "#3A2A4D"
   text: "#C7B8E0"
@@ -212,3 +246,70 @@ palette:
 
 <img width="1136" src="https://github.com/squidowl/halloy/assets/2248455/c23aef2e-7ed5-4337-bec9-741ccb8f84e2">
 
+## Catppuccin Latte
+
+```yaml
+name: "catpuccin-latte"
+# https://catppuccin.com/
+
+palette:
+  background: "#eff1f5" # Base
+  text: "#4c4f69" # Text
+  action: "#dc8a78" # Rosewater
+  accent: "#5c5f77" # Subtext1
+  alert: "#df8e1d" # Yellow
+  error: "#d20f39" # Red
+  info: "#1e66f5" # Blue
+  success: "#40a02b" # Green
+```
+
+## Catpuccin Frappé
+
+```yaml
+name: "catpuccin-frappe"
+#https://catppuccin.com/
+
+palette:
+  background: "#303446" # Base
+  text: "#c6d0f5" # Text
+  action: "#f2d5cf" # Rosewater
+  accent: "#a5adce" # Subtext1
+  alert: "#e5c890" # Yellow
+  error: "#e78284" # Red
+  info: "#8caaee" # Blue
+  success: "#a6d189" # Green
+```
+
+## Catpuccin Macchiato
+
+```yaml
+name: "catpuccin-macchiato"
+# https://catppuccin.com/
+
+palette:
+  background: "#24273a" # Base
+  text: "#cad3f5" # Text
+  action: "#f4dbd6" # Rosewater
+  accent: "#b8c0e0" # Subtext1
+  alert: "#eed49f" # Yellow
+  error: "#ed8796" # Red
+  info: "#8aadf4" # Blue
+  success: "#a6da95" # Green
+```
+
+## Catpuccin Mocha
+
+```yaml
+name: "catpuccin-mocha"
+# https://catppuccin.com/
+
+palette:
+  background: "#1e1e2e" # Base
+  text: "#cdd6f4" # Text
+  action: "#f5e0dc" # Rosewater
+  accent: "#bac2de" # Subtext1
+  alert: "#f9e2af" # Yellow
+  error: "#f38ba8" # Red
+  info: "#89b4fa" # Blue
+  success: "#a6e3a1" # Green
+```
