@@ -5,7 +5,7 @@ You can add new themes to Halloy by adding the below configurations to a `{theme
 - macOS: `$HOME/Library/Application Support/halloy/themes`
 - Windows: `{FOLDERID_RoamingAppData}\halloy\themes`
 
-You can then change the theme by editing the `theme:` field to the filename without the .yaml extension to select the theme you want.
+You can then change the theme by editing the `theme:` field in your `config.yaml` file to the filename without the .yaml extension to select the theme you want.
 e.g.
 ```yaml
 theme: "ferra"
