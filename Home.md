@@ -1,5 +1,5 @@
 Welcome to the Halloy wiki.
 
-- [Settings](https://github.com/squidowl/halloy/wiki/Settings)
+- [Configuration](https://github.com/squidowl/halloy/wiki/Configuration)
 - [Themes](https://github.com/squidowl/halloy/wiki/Themes)
 - [Wallpapers](https://github.com/squidowl/halloy/wiki/Wallpapers)
