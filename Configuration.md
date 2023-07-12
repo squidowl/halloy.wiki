@@ -127,3 +127,24 @@ buffer:
   input_visibility: Always
 ```
 
+## Channel
+
+### Users
+
+By default, the user list is displayed and positioned to the right when entering a channel.
+
+```yaml
+buffer:
+  # Channel buffer settings
+  channel:
+    # User list settings
+    users:
+      # Visible by default
+      # - Default is true
+      visible: true
+      # List position
+      # - Left: Left side of pane
+      # - Right: Right side of pane [default]
+      position: Right  
+```
+
