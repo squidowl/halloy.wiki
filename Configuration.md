@@ -1,4 +1,6 @@
-# ZNC example
+# Server
+
+## ZNC example
 Here is an example configuration for connecting to a ZNC server.
 
 ```yaml
@@ -10,7 +12,7 @@ Here is an example configuration for connecting to a ZNC server.
     use_tls: true
 ```
 
-# Soju example
+## Soju example
 Here is an example configuration for connecting to a ZNC server.
 
 ```yaml
@@ -23,7 +25,7 @@ Here is an example configuration for connecting to a ZNC server.
     use_tls: true
 ```
 
-# Allow invalid certificates
+## Allow invalid certificates
 The following configuration allows for the acceptance of invalid certificates.
 
 ```yaml
