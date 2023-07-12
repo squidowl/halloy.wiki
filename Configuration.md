@@ -107,7 +107,7 @@ By default, there are no timestamp brackets. The below examples changes this to 
 ```yaml
 buffer:
   timestamp:
-    # Nickname brackets:
+    # Timestamp brackets:
     # - Default is empty ""
     brackets:
       left: "["
