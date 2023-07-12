@@ -114,3 +114,16 @@ buffer:
       right: "]"
 
 ```
+## Input Visibility
+
+By default, the `input_visibility` is set to `Always`, which means the text input is always visible regardless of the focus of the buffer. 
+Alternatively, you can set the option to `Focused`. With this setting, the text input will only be displayed when the buffer is focused. 
+
+```yaml
+buffer:
+  # Input visibility behaviour
+  # - Always: Show input at all times [default]
+  # - Focused: Only show input when the buffer is focused
+  input_visibility: Always
+```
+
