@@ -2,7 +2,7 @@ All of these configuration is to be done in your `config.yaml` file that you con
 
 # Server
 
-## All server fields
+## Fields
 
 ```yaml
 server:
