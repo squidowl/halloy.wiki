@@ -2,6 +2,81 @@ All of these configuration is to be done in your `config.yaml` file that you con
 
 # Server
 
+## All server fields
+
+```yaml
+server:
+  network:
+    # The client's nickname.
+    nickname: "halloy"
+    # The client's NICKSERV password.
+    nick_password: "nick_password"
+    # Alternative nicknames for the client, if the default is taken.
+    alt_nicks:
+      - "foo"
+      - "bar"
+    # The client's username.
+    username: "username"
+    # The client's real name.
+    realname: "realname"
+    # The server to connect to.
+    server: "irc.libera.chat"
+    # The port to connect on.
+    port: 6697
+    # The password to connect to the server.
+    password: "password"
+    # Whether or not to use TLS.
+    # Clients will automatically panic if this is enabled without TLS support.
+    use_tls: true
+    # The path to the TLS certificate for this server in DER format.
+    cert_path:  "/cert/path"
+    # The path to a TLS certificate to use for CertFP client authentication in DER format.
+    client_cert_path:  "/client/cert/path"
+    # The password for the certificate to use in CertFP authentication.
+    client_cert_pass:  "client_cert_pass"
+    # On `true`, all certificate validations are skipped. Defaults to `false`.
+    dangerously_accept_invalid_certs: false
+    # The encoding type used for this connection.
+    # This is typically UTF-8, but could be something else.
+    encoding:  "UTF-8"
+    # A list of channels to join on connection.
+    channels:
+      - "#halloy"
+    # User modes to set on connect. Example: "+RB -x"
+    umodes: "+RB -x"
+    # The text that'll be sent in response to CTCP USERINFO requests.
+    user_info: "halloy"
+    # The amount of inactivity in seconds before the client will ping the server.
+    ping_time: 60
+    # The amount of time in seconds for a client to reconnect due to no ping response.
+    ping_timeout: 180
+    # The length in seconds of a rolling window for message throttling. If more than
+    # `max_messages_in_burst` messages are sent within `burst_window_length` seconds, additional
+    # messages will be delayed automatically as appropriate. In particular, in the past
+    # `burst_window_length` seconds, there will never be more than `max_messages_in_burst` messages
+    # sent.
+    burst_window_length: 10,
+    # The maximum number of messages that can be sent in a burst window before they'll be delayed.
+    # Messages are automatically delayed as appropriate.
+    max_messages_in_burst: 5,
+    # Whether the client should use NickServ GHOST to reclaim its primary nickname if it is in
+    # use. This has no effect if `nick_password` is not set.
+    should_ghost: false,
+    # The command(s) that should be sent to NickServ to recover a nickname. The nickname and
+    # password will be appended in that order after the command.
+    # E.g. `["RECOVER", "RELEASE"]` means `RECOVER nick pass` and `RELEASE nick pass` will be sent
+    # in that order.
+    ghost_sequence:
+      - "RECOVER"
+      - "RELEASE"
+    # A mapping of channel names to keys for join-on-connect.
+    channel_keys
+      key1: value1
+      key2: value2
+}
+
+```
+
 ## ZNC example
 Here is an example configuration for connecting to a ZNC server.
 
