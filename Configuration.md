@@ -70,7 +70,7 @@ server:
       - "RECOVER"
       - "RELEASE"
     # A mapping of channel names to keys for join-on-connect.
-    channel_keys
+    channel_keys:
       key1: value1
       key2: value2
 
