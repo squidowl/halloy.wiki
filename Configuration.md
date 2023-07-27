@@ -106,7 +106,7 @@ servers:
 External auth uses a PEM encoded X509 certificate. 
 Reference https://libera.chat/guides/certfp for more details on how to set up.
 
-```
+```yaml
 servers:
   libera:
     nickname: test
@@ -120,7 +120,7 @@ servers:
 
 ### PLAIN
 
-```
+```yaml
 servers:
   libera:
     nickname: test
