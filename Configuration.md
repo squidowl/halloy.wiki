@@ -103,7 +103,8 @@ servers:
 
 ### EXTERNAL
 
-External auth uses a PEM encoded X509 certificate. Reference https://libera.chat/guides/certfp for more details on how to set up.
+External auth uses a PEM encoded X509 certificate. 
+Reference https://libera.chat/guides/certfp for more details on how to set up.
 
 ```
 servers:
