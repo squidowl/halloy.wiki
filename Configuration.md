@@ -55,7 +55,7 @@ server:
         # Account password
         password: "password"
       # sasl EXTERNAL 
-      external
+      external:
         # The path to PEM encoded X509 certificate for external auth
         cert: "/cert/path"
     # User modes to set on connect. Example: "+RB -x"
