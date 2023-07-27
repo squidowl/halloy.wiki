@@ -99,6 +99,37 @@ servers:
     use_tls: true
 ```
 
+## SASL authentication
+
+### EXTERNAL
+
+```
+servers:
+  libera:
+    nickname: test
+    server: irc.libera.chat
+    port: 6697
+    use_tls: true
+    sasl:
+      external:
+        cert: "/path/to/PEM/cert"
+```
+
+### PLAIN
+
+```
+servers:
+  libera:
+    nickname: test
+    server: irc.libera.chat
+    port: 6697
+    use_tls: true
+    sasl:
+      plain:
+        username: "username"
+        password: "password"
+```
+
 ## Allow invalid certificates
 The following configuration allows for the acceptance of invalid certificates.
 
