@@ -70,6 +70,27 @@ server:
     ghost_sequence:
       - "RECOVER"
       - "RELEASE"
+    # Command(s) which are executed once connected.
+    on_connect:
+      - "/msg NickServ IDENTIFY foo bar"
+
+
+```
+## On connect commands
+It is possible to run command(s) once connected to a server with `on_connect`.  
+Below is an example where we identify with NickServ when connected to libera.
+
+```yaml
+servers:
+  libera:
+    nickname: foobar
+    server: irc.libera.chat
+    port: 6667
+    use_tls: true
+    on_connect:
+      - "/msg NickServ IDENTIFY foobar barbaz"
+    # - other command
+    # - other command
 ```
 
 ## ZNC example
