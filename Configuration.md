@@ -1,4 +1,4 @@
-All of these configuration is to be done in your `config.yaml` file that you configured the first time you started halloy.
+All configuration is to be done in your `config.yaml` file that you configured the first time you started Halloy.
 
 # Server
 
@@ -165,7 +165,7 @@ servers:
 ```
 
 # Font
-To change, specify the monospaced font family to use. The below example changes the default font to [Fira Code](https://github.com/tonsky/FiraCode).
+To change the font in use, specify the monospace font family to use with `font`. The below example changes the default font to [Fira Code](https://github.com/tonsky/FiraCode).
 
 ```yaml
 font: 
