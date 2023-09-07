@@ -1,6 +1,6 @@
 Keyboard shortcuts for Halloy
 
-| Name                     | Code                    | MacOS              | Other              |
+| Name                     | Configuration field     | MacOS              | Other              |
 |--------------------------|-------------------------|--------------------|--------------------|
 | Moves focus up           | `move_up`               | <kbd>⌥</kbd> + <kbd>↑</kbd>              | <kbd>alt</kbd>+ <kbd>↑</kbd>            |
 | Moves focus down         | `move_down`             | <kbd>⌥</kbd> + <kbd>↓</kbd>              | <kbd>alt</kbd>+ <kbd>↓</kbd>            |
@@ -24,7 +24,7 @@ keys:
   move_left: alt+h
   move_right: alt+l
   # ..
-  # [Code]: [keybind]
+  # [field]: [keybind]
 ```
 
 
