@@ -107,7 +107,7 @@ servers:
 ```
 
 ## Soju example
-Here is an example configuration for connecting to a ZNC server.
+Here is an example configuration for connecting to a Soju server.
 
 ```yaml
 servers:
