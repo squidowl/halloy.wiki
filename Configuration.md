@@ -291,3 +291,64 @@ dashboard:
   sidebar_default_action: NewPane
 ``` 
 
+# Notification
+
+## Enable notifications 
+
+You can enable desktop notification for certain events. The following events are supported:
+- Connected
+- Disconnected
+- Reconnected
+- Highlight
+
+```yaml
+# Notifications settings
+notifications:
+  highlight:
+    enabled: true
+  connected:
+    enabled: true
+```
+
+## Customize notifications 
+
+It is possible to change notifications sounds. Depending on the OS, different default sounds are available.
+
+```yaml
+# Notifications settings
+notifications:
+  highlight:
+    enabled: true
+    sound: Morse
+  connected:
+    enabled: true
+    sound: Submarine
+```
+
+Below you can see default sounds for the different operating systems.
+
+### macOS (`/System/Library/Sounds/`)
+- Basso
+- Blow
+- Bottle
+- Frog
+- Funk
+- Glass
+- Hero
+- Morse
+- Ping
+- Pop
+- Purr
+- Sosumi
+- Submarine
+- Tink
+
+### Windows
+- Default
+- IM
+- Mail
+- Reminder
+- SMS
+
+### Unix
+- message-new-instant
