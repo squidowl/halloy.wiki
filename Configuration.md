@@ -5,7 +5,7 @@ All configuration is to be done in your `config.yaml` file that you configured t
 ## Fields
 
 ```yaml
-server:
+servers:
   network:
     # The client's nickname.
     nickname: "halloy"
