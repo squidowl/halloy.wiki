@@ -254,6 +254,30 @@ buffer:
   input_visibility: Always
 ```
 
+## Server Messages
+
+Customize certain server messages. Currently the following server messages are support: `join`, `part` and `quit`.
+
+```yaml
+buffer:
+  server_messages:
+    # When a user joins
+    join:
+      # Exclude the message from showing [default: false]
+      exclude: false
+      # Adjust username format [default: Full]
+      # - Short: "nick has joined the channel"
+      # - Full: "nick (~user@host) has joined the channel"
+      user_format: Full  
+    # When a user parts
+    part:
+      exclude: true
+    # When a user quits
+    quit:
+      exclude: false
+      user_format: Short 
+```
+
 ## Channel
 
 ### Users
