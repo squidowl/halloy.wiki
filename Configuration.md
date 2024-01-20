@@ -102,7 +102,7 @@ servers:
     nickname: znc-user/znc-network
     server: znc.example.com
     port: 6667
-    password: your-password
+    password: "your-password"
     use_tls: true
 ```
 
