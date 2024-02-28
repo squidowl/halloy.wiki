@@ -263,18 +263,21 @@ buffer:
   server_messages:
     # When a user joins
     join:
-      # Exclude the message from showing [default: false]
-      exclude: false
+      # Exclude the message from showing [default: All]
+      # - exclude [All, None, !Smart seconds]:
+      #   - Smart will show a server message if the user has sent a message
+      #     in the given time interval (seconds) prior to the server message
+      exclude: All
       # Adjust username format [default: Full]
       # - Short: "nick has joined the channel"
       # - Full: "nick (~user@host) has joined the channel"
       user_format: Full  
     # When a user parts
     part:
-      exclude: true
+      exclude: None
     # When a user quits
     quit:
-      exclude: false
+      exclude: !Smart 1200
       user_format: Short 
 ```
 
