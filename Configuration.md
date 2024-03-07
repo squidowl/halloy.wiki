@@ -49,13 +49,13 @@ servers:
     # Only `plain` or `external` can be defined, don't list both
     sasl: 
       # sasl PLAIN
-      plain:
+      !plain
         # Account name
         username: "username"
         # Account password
         password: "password"
       # sasl EXTERNAL 
-      external:
+      !external
         # The path to PEM encoded X509 certificate for external auth
         cert: "/cert/path"
     # User modes to set on connect. Example: "+RB -x"
@@ -135,7 +135,7 @@ servers:
     port: 6697
     use_tls: true
     sasl:
-      external:
+      !external
         cert: "/path/to/PEM/cert"
 ```
 
@@ -149,7 +149,7 @@ servers:
     port: 6697
     use_tls: true
     sasl:
-      plain:
+      !plain
         username: "username"
         password: "password"
 ```
