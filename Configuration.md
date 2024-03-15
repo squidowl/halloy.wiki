@@ -316,10 +316,11 @@ This can be changed to `ReplacePane` to replace current selected pane instead.
 ```yaml
 # Dashboard settings
 dashboard:
-  # Default action when selecting channels in the sidebar:
-  # - NewPane: Open a new pane for each unique channel [default]
-  # - ReplacePane: Replace the currently selected pane
-  sidebar_default_action: NewPane
+  sidebar:
+    # Default action when selecting channels in the sidebar:
+    # - NewPane: Open a new pane for each unique channel [default]
+    # - ReplacePane: Replace the currently selected pane
+    sidebar_default_action: NewPane
 ``` 
 
 # Notification
