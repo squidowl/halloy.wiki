@@ -1,1 +1,2 @@
-# Please visit [halloy.squiowl.org](https://halloy.squidowl.org/).
+If you need information or assistance with configuration, visit the [website](https://halloy.squidowl.org/).  
+Join **#halloy** on libera.chat if you have questions or looking for help.
