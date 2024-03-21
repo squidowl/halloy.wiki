@@ -1,1 +1,1 @@
-Please visit [halloy.squiowl.org](https://halloy.squidowl.org/) for a Wiki.
+# Please visit [halloy.squiowl.org](https://halloy.squidowl.org/).
